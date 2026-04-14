@@ -1,0 +1,4 @@
+imageio-ffmpeg
+python-dotenv
+requests
+vosk
